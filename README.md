@@ -10,7 +10,7 @@ You can click the Preview link to take a look at your changes.
 --->
 Recent Projects and Repositories
 
-1. [WordPress eCommerce Benchmarking Toolkit - https://github.com/RASdoto/ecommerce-plugin-benchmarking-toolkit 
+1. WordPress eCommerce Benchmarking Toolkit - https://github.com/RASdoto/ecommerce-plugin-benchmarking-toolkit 
 Database Reset Utility - https://github.com/RASdoto/Woo-Clear-Database
 2. Marketing Skills https://github.com/RASdoto/Marketing-Skills-Claude
 3. Landing Page A/B testing -  https://github.com/ababir31/Landing-A-B-Test
